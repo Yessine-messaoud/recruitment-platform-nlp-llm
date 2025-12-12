@@ -1,0 +1,56 @@
+.offer-form-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.offer-form-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.offer-form .form-group {
+    margin-bottom: 25px;
+}
+
+.offer-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.offer-form input,
+.offer-form textarea,
+.offer-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.offer-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-submit {
+    background-color: #4CAF50;
+    padding: 12px 30px;
+}
+
+.btn-cancel {
+    background-color: #f44336;
+    padding: 12px 30px;
+}
