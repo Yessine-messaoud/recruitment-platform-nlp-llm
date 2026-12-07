@@ -22,7 +22,7 @@ except:
     nltk.download('wordnet')
 
 app = Flask(__name__)
-app.secret_key = 'ton_secret_key' 
+app.secret_key = os.getenv('FLASK_SECRET_KEY', 'dev-secret-change-me') 
 
 # Add template context processor
 @app.context_processor
@@ -44,8 +44,7 @@ app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['MAX_CONTENT_LENGTH'] = 2 * 1024 * 1024  # 2MB max
 
 # Set your API key
-os.environ["GOOGLE_API_KEY"] = "AIzaSyCDYxEq-Kyq5Qw-YpwUpXXdeY7_k1FnNGY"
-genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
+genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 # Load model
 model = genai.GenerativeModel("models/gemini-1.5-pro")
